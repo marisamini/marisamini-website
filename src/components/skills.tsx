@@ -29,6 +29,18 @@ const dynamicsModules = [
   "Project Operations",
 ];
 
+const solutionArchitectureSkills = [
+  "Microsoft Dataverse",
+  "Power Automate",
+  "Application Lifecycle Management (ALM)",
+  "REST APIs & System Integrations",
+  "Microsoft Azure",
+  "Microsoft Entra ID",
+  "GitHub",
+  "Lovable",
+  "AI-Assisted Development",
+];
+
 const certifications = [
   "Microsoft Certified: AI Business Professional",
   "Microsoft Power Platform Solution Architect Expert",
@@ -94,6 +106,22 @@ export default function TechnicalSkills() {
             ))}
           </ul>
         </div>
+      </div>
+
+      <div>
+        <h3 className="mb-2 text-sm font-medium text-gray-400">
+          Solution Architecture & Application Development
+        </h3>
+        <ul className="flex flex-wrap gap-2">
+          {solutionArchitectureSkills.map((skill) => (
+            <li
+              key={skill}
+              className="rounded bg-gray-800 px-2 py-1 text-sm text-gray-300"
+            >
+              {skill}
+            </li>
+          ))}
+        </ul>
       </div>
     </section>
   );

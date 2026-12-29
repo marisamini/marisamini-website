@@ -10,11 +10,11 @@ export const metadataConfig: Metadata = {
     template: "%s | Marisa Mini",
   },
   description:
-    "Microsoft Dynamics Consultant at RSM US LLP. Data Science background with expertise in CRM implementations, Power Platform, and data analysis.",
+    "Microsoft Dynamics 365 & Power Platform Solutions Consultant at RSM US LLP. Data Science background with expertise in CRM implementations, Power Platform, and data analysis.",
   openGraph: {
     type: "website",
     url: siteUrl,
-    title: "Marisa Mini | Microsoft Dynamics Consultant",
+    title: "Marisa Mini | Microsoft Dynamics 365 & Power Platform Solutions Consultant",
     description:
       "Technology Consultant for Microsoft Dynamics 365. CRM implementations, Power Platform, Data Science.",
     images: [

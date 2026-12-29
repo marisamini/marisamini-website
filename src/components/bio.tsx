@@ -6,11 +6,13 @@ export default function Bio() {
       <h2 className="text-lg font-semibold text-emerald-400 md:text-lg">About</h2>
       <div className="space-y-4 text-base text-gray-300 md:text-[15px]">
         <p>
-          I am a Technology Consultant for Microsoft Dynamics 365 software at{" "}
-          <span className="text-emerald-400">💼 Bond Consulting Services</span>, specializing
-          in CRM system implementations. With a degree in Data Science, I bring
-          expertise in 📊 data analysis, predictive modeling, and machine
-          learning.
+          I am a Solutions Consultant at Bond Consulting Services, specializing
+          in Microsoft Dynamics 365, Power Platform, and CRM solution design. My
+          experience spans small-business, middle-market, and enterprise
+          implementations, with a focus on business process automation, system
+          integrations, and emerging AI-assisted application development. With a
+          degree in Data Science, I also bring expertise in data analysis,
+          predictive modeling, and machine learning.
         </p>
         <p>
           In addition to my technical skills, I excel in presenting complex

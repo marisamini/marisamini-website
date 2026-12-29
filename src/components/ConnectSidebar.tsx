@@ -15,6 +15,8 @@ const FOCUS_AREAS = [
   "CRM implementations",
   "Power Platform",
   "Data & automation",
+  "Solution Architecture",
+  "AI-Assisted Application Development",
 ];
 
 const SELECTED_OUTCOMES = [

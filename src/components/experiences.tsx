@@ -3,17 +3,53 @@ import React from "react";
 // Add or edit entries below. Copy a block and fill in period, role, company, description, technologies.
 const experiences = [
   {
-    period: "2025 – 2026",
-    role: "Customer Service and Sales Module Implementation",
-    company: "Customer Voice and ClickDimensions",
+    period: "2026 – 2027",
+    role: "Enterprise Sales Implementation",
+    company: "Healthcare Company · Enterprise",
     description:
-      "Implemented Customer Service and Sales modules with Customer Voice surveys and ClickDimensions, building automations and survey flows to enhance customer engagement and insights.",
-    technologies: ["Customer Service Hub", "Sales Hub", "Customer Voice", "ClickDimensions", "Power Automate"],
+      "Designing and developing CRM solutions as part of a large-scale Dynamics 365 Sales implementation involving a cross-functional team of over 40 professionals. Contributing across solution design, development, business process automation, data migration, testing, and deployment readiness.",
+    technologies: [
+      "Dynamics 365 Sales",
+      "Dataverse",
+      "Power Automate",
+      "JavaScript",
+      "Data Migration",
+      "ALM",
+    ],
+  },
+  {
+    period: "2026 – 2027",
+    role: "AI-Assisted Support Application Development",
+    company: "Technology Consulting Firm · Internal Initiative",
+    description:
+      "Developing an internal support application integrating Lovable with Dynamics 365 to centralize case management visibility, operational reporting, and support workflows. Contributing to integration architecture, environment separation, and Azure deployment planning.",
+    technologies: [
+      "Lovable",
+      "Dynamics 365",
+      "Dataverse",
+      "GitHub",
+      "Azure",
+      "API Integration",
+    ],
+  },
+  {
+    period: "2025 – 2026",
+    role: "Customer Service Implementation",
+    company: "Government Project · Small Business",
+    description:
+      "Implemented a Dynamics 365 Customer Service solution encompassing case management, queues, routing, service-level agreements, and knowledge management. Integrated Customer Voice and ClickDimensions to support customer feedback, communications, and automated workflows.",
+    technologies: [
+      "Customer Service Hub",
+      "Customer Voice",
+      "ClickDimensions",
+      "Power Automate",
+      "Dynamics 365",
+    ],
   },
   {
     period: "2025",
     role: "Project Operations Implementation",
-    company: "Integration with Business Central",
+    company: "Integration with Business Central · Middle Market",
     description:
       "Helped lead a Project Operations implementation integrated with Business Central, co-designing the solution and managing end-to-end data migration to ensure accurate and timely go-live.",
     technologies: ["Project Operations", "Dynamics 365", "Business Central", "Data Migration"],
@@ -21,7 +57,7 @@ const experiences = [
   {
     period: "2024",
     role: "Sales Software Implementation",
-    company: "Healthcare Company",
+    company: "Healthcare Company · Middle Market",
     description:
       "Designed and implemented a tailored sales solution to streamline operations and improve user adoption, leading to enhanced business processes and efficiency.",
     technologies: ["Dynamics 365", "Power Platform", "Sales Hub"],
@@ -29,7 +65,7 @@ const experiences = [
   {
     period: "2024",
     role: "Power Pages (Portal) Implementation",
-    company: "Healthcare Company",
+    company: "Healthcare Company · Middle Market",
     description:
       "Developed and deployed a custom portal to enhance interactions and improve accessibility for healthcare services.",
     technologies: ["Power Pages", "Power Platform", "Azure", "JavaScript", "HTML"],
@@ -37,7 +73,7 @@ const experiences = [
   {
     period: "2024",
     role: "Project Operations Implementation",
-    company: "Healthcare Company",
+    company: "Healthcare Company · Middle Market",
     description:
       "Co-designed project operations tools to optimize resource management and streamline project tracking.",
     technologies: ["Project Operations", "Dynamics 365"],
@@ -45,7 +81,7 @@ const experiences = [
   {
     period: "2024",
     role: "Sales Software Implementation",
-    company: "Food & Beverage Company",
+    company: "Food & Beverage Company · Middle Market",
     description:
       "Implemented a sales software solution to enhance customer relationship management and provide actionable insights for the sales team.",
     technologies: ["Dynamics 365", "Power BI", "Sales Hub"],
@@ -53,7 +89,7 @@ const experiences = [
   {
     period: "2023",
     role: "Customer Service Implementation",
-    company: "Bio-Chemical Company",
+    company: "Bio-Chemical Company · Middle Market",
     description:
       "Built a custom CRM solution to enhance customer service workflows and improve responsiveness to client inquiries.",
     technologies: ["Customer Service Hub", "Power Apps"],
@@ -61,7 +97,7 @@ const experiences = [
   {
     period: "2023",
     role: "Power Pages (Portal) Implementation",
-    company: "Government Project",
+    company: "Government Project · Middle Market",
     description:
       "Built a secure and user-friendly portal for government operations, focusing on accessibility and efficiency for public services.",
     technologies: ["Power Pages", "Azure AD", "Power Platform", "JavaScript", "HTML"],

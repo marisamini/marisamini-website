@@ -27,7 +27,7 @@ export default function Avatar() {
       </div>
       <div className="text-center">
         <h1 className="text-2xl font-bold text-gray-100">Marisa Mini</h1>
-        <p className="text-emerald-400">Microsoft Dynamics Consultant</p>
+        <p className="text-emerald-400">Microsoft Dynamics 365 & Power Platform Solutions Consultant</p>
       </div>
     </section>
   );

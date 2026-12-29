@@ -22,7 +22,7 @@ function HomeContent({
   return (
     <div className="mx-auto flex min-h-screen max-w-5xl gap-12 px-4 py-8 md:px-6 md:py-12 md:gap-16">
       <aside className="hidden w-56 shrink-0 md:block">
-        <div className="sticky top-24">
+        <div className="sticky top-24 max-h-[calc(100vh-7rem)] overflow-y-auto">
           <Avatar />
           <div className="mt-8">
             <Menu activeItem={activeItem} handleClick={handleClick} />
